@@ -1,0 +1,21 @@
+{
+  "welcome": "🎮 Welcome to **GameVault Bot**!\nSend any video link to download it instantly.",
+  "choose_lang": "🌍 Choose your language:",
+  "menu": "📋 **Main Menu**\nChoose an option below 👇",
+  "btn_download": "⬇️ Download",
+  "btn_search": "🔍 Search",
+  "btn_news": "📰 News",
+  "btn_settings": "⚙️ Settings",
+  "choose_quality": "🎬 Choose quality for:",
+  "downloading": "⏬ Downloading… please wait.",
+  "uploading": "📤 Uploading to Telegram…",
+  "sent_delete_notice": "✅ File sent! It will be deleted from the server after 60 seconds. Save it quickly!",
+  "download_failed": "❌ Download failed: {error}\nPlease check the link or try another quality.",
+  "too_large": "⚠️ File too large for Telegram ({size} MB). Max is ~50 MB via cloud API.",
+  "link_detected": "🔗 Detected platform: **{platform}**",
+  "search_prompt": "🔎 Type what you want to search (YouTube & more):",
+  "no_results": "😕 No results found.",
+  "admin_only": "🚫 Admins only.",
+  "rate_limited": "🐢 Slow down! Try again in a moment.",
+  "lang_set": "✅ Language updated."
+}
